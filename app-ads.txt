@@ -1,0 +1,4 @@
+# OVERLOAD: Truck Stack (com.tepeleme.overload) — reklam satıcıları
+# Google AdMob
+google.com, pub-7328643349038195, DIRECT, f08c47fec0942fa0
+# AppLovin (hesap açılınca AppLovin panelindeki satır buraya eklenecek)
