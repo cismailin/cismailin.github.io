@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="MetroGrid">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1B2A4E"/>
+      <stop offset="1" stop-color="#0D1428"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- the city grid -->
+  <g stroke="#2C3E6B" stroke-width="3" opacity=".9">
+    <path d="M64 0V512M128 0V512M192 0V512M256 0V512M320 0V512M384 0V512M448 0V512"/>
+    <path d="M0 64H512M0 128H512M0 192H512M0 256H512M0 320H512M0 384H512M0 448H512"/>
+  </g>
+  <rect width="512" height="256" rx="112" fill="url(#glow)"/>
+  <!-- a crossing line (teal) -->
+  <path d="M40 318H176L224 270H472" fill="none" stroke="#0E1730" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M40 318H176L224 270H472" fill="none" stroke="#2EC4B6" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- the M: one bold line with 45-degree bends, metro-map style -->
+  <path d="M118 404V170L256 300L394 170V404" fill="none" stroke="#0E1730" stroke-width="66" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M118 404V170L256 300L394 170V404" fill="none" stroke="#FF8A3D" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- stations -->
+  <g fill="#FFFFFF" stroke="#0E1730" stroke-width="10">
+    <circle cx="118" cy="404" r="26"/>
+    <circle cx="394" cy="404" r="26"/>
+    <circle cx="118" cy="170" r="22"/>
+    <circle cx="394" cy="170" r="22"/>
+    <!-- interchange where the lines meet -->
+    <rect x="212" y="262" width="88" height="56" rx="28"/>
+  </g>
+  <circle cx="472" cy="270" r="18" fill="#FFFFFF" stroke="#0E1730" stroke-width="9"/>
+</svg>
