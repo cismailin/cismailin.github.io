@@ -1,35 +1,86 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="MetroGrid">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1B2A4E"/>
-      <stop offset="1" stop-color="#0D1428"/>
-    </linearGradient>
-    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".10"/>
-      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
-  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
-  <!-- the city grid -->
-  <g stroke="#2C3E6B" stroke-width="3" opacity=".9">
-    <path d="M64 0V512M128 0V512M192 0V512M256 0V512M320 0V512M384 0V512M448 0V512"/>
-    <path d="M0 64H512M0 128H512M0 192H512M0 256H512M0 320H512M0 384H512M0 448H512"/>
-  </g>
-  <rect width="512" height="256" rx="112" fill="url(#glow)"/>
-  <!-- a crossing line (teal) -->
-  <path d="M40 318H176L224 270H472" fill="none" stroke="#0E1730" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M40 318H176L224 270H472" fill="none" stroke="#2EC4B6" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
-  <!-- the M: one bold line with 45-degree bends, metro-map style -->
-  <path d="M118 404V170L256 300L394 170V404" fill="none" stroke="#0E1730" stroke-width="66" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M118 404V170L256 300L394 170V404" fill="none" stroke="#FF8A3D" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
-  <!-- stations -->
-  <g fill="#FFFFFF" stroke="#0E1730" stroke-width="10">
-    <circle cx="118" cy="404" r="26"/>
-    <circle cx="394" cy="404" r="26"/>
-    <circle cx="118" cy="170" r="22"/>
-    <circle cx="394" cy="170" r="22"/>
-    <!-- interchange where the lines meet -->
-    <rect x="212" y="262" width="88" height="56" rx="28"/>
-  </g>
-  <circle cx="472" cy="270" r="18" fill="#FFFFFF" stroke="#0E1730" stroke-width="9"/>
+<defs>
+<linearGradient id="a-sky" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="246">
+<stop offset="0" stop-color="#022A20"/>
+<stop offset="1" stop-color="#0C7F5E"/>
+</linearGradient>
+<linearGradient id="a-gnd" gradientUnits="userSpaceOnUse" x1="0" y1="240" x2="0" y2="512">
+<stop offset="0" stop-color="#086049"/>
+<stop offset="1" stop-color="#02281E"/>
+</linearGradient>
+<linearGradient id="a-beam" gradientUnits="userSpaceOnUse" x1="0" y1="262" x2="0" y2="512">
+<stop offset="0" stop-color="#FFFFFF"/>
+<stop offset="0.28" stop-color="#F2FF80"/>
+<stop offset="1" stop-color="#C4F52C"/>
+</linearGradient>
+<radialGradient id="a-halo" gradientUnits="userSpaceOnUse" cx="256" cy="236" r="250">
+<stop offset="0" stop-color="#8CFFB0" stop-opacity="0.75"/>
+<stop offset="0.5" stop-color="#4DE89A" stop-opacity="0.3"/>
+<stop offset="1" stop-color="#2FCF8A" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="a-round"><rect width="512" height="512" rx="112"/></clipPath>
+</defs>
+<g clip-path="url(#a-round)">
+<g id="bg">
+<rect x="-140" y="-140" width="792" height="792" fill="url(#a-sky)" />
+<path d="M-140 242V190H-96V160H-50V204H-26V178H36V150H78V196H104V122H150V242ZM652 242V186H606V150H560V198H532V168H480V196H446V136H402V176H362V242Z" fill="#06523F" />
+<rect x="44" y="170" width="13" height="15" rx="3" fill="#C4F52C" />
+<rect x="44" y="198" width="13" height="15" rx="3" fill="#C4F52C" />
+<rect x="14" y="206" width="13" height="15" rx="3" fill="#C4F52C" />
+<rect x="112" y="142" width="13" height="15" rx="3" fill="#C4F52C" />
+<rect x="425" y="158" width="13" height="15" rx="3" fill="#C4F52C" />
+<rect x="425" y="186" width="13" height="15" rx="3" fill="#C4F52C" />
+<rect x="491" y="190" width="13" height="15" rx="3" fill="#C4F52C" />
+<rect x="459" y="214" width="13" height="15" rx="3" fill="#C4F52C" />
+<rect x="-140" y="240" width="792" height="412" fill="url(#a-gnd)" />
+<path d="M121.9 240L123.1 240L-1982.5 652L-2003.1 652Z" fill="#12906D" />
+<path d="M136.7 240L138 240L-1732.6 652L-1753.2 652Z" fill="#12906D" />
+<path d="M151.6 240L152.8 240L-1482.8 652L-1503.3 652Z" fill="#12906D" />
+<path d="M166.4 240L167.6 240L-1232.9 652L-1253.5 652Z" fill="#12906D" />
+<path d="M181.2 240L182.4 240L-983 652L-1003.6 652Z" fill="#12906D" />
+<path d="M196.1 240L197.3 240L-733.2 652L-753.8 652Z" fill="#12906D" />
+<path d="M210.9 240L212.1 240L-483.3 652L-503.9 652Z" fill="#12906D" />
+<path d="M225.7 240L226.9 240L-233.4 652L-254 652Z" fill="#12906D" />
+<path d="M240.6 240L241.8 240L16.4 652L-4.2 652Z" fill="#12906D" />
+<path d="M270.2 240L271.4 240L516.2 652L495.6 652Z" fill="#12906D" />
+<path d="M285.1 240L286.3 240L766 652L745.4 652Z" fill="#12906D" />
+<path d="M299.9 240L301.1 240L1015.9 652L995.3 652Z" fill="#12906D" />
+<path d="M314.7 240L315.9 240L1265.8 652L1245.2 652Z" fill="#12906D" />
+<path d="M329.6 240L330.8 240L1515.6 652L1495 652Z" fill="#12906D" />
+<path d="M344.4 240L345.6 240L1765.5 652L1744.9 652Z" fill="#12906D" />
+<path d="M359.2 240L360.4 240L2015.3 652L1994.8 652Z" fill="#12906D" />
+<path d="M374 240L375.3 240L2265.2 652L2244.6 652Z" fill="#12906D" />
+<path d="M388.9 240L390.1 240L2515.1 652L2494.5 652Z" fill="#12906D" />
+<rect x="-140" y="262" width="792" height="4" fill="#12906D" />
+<rect x="-140" y="286" width="792" height="5.5" fill="#12906D" />
+<rect x="-140" y="320" width="792" height="8" fill="#12906D" />
+<rect x="-140" y="370" width="792" height="11.5" fill="#12906D" />
+<rect x="-140" y="446" width="792" height="17" fill="#12906D" />
+<rect x="-140" y="564" width="792" height="26" fill="#12906D" />
+</g>
+<g id="fg">
+<circle cx="256" cy="236" r="250" fill="url(#a-halo)" />
+<path d="M218.1 262L293.9 262L601.4 652L-89.4 652Z" fill="url(#a-beam)" />
+<path d="M240.9 262L243.8 262L144.3 652L117.8 652Z" fill="#0A6A4F" />
+<path d="M268.2 262L271.1 262L394.2 652L367.7 652Z" fill="#0A6A4F" />
+<path d="M133 370H379L388.1 381.5H123.9Z" fill="#0A6A4F" />
+<path d="M73 446H439L452.4 463H59.6Z" fill="#0A6A4F" />
+<path d="M-20 564H532L552.5 590H-40.5Z" fill="#0A6A4F" />
+<path d="M168 300H344L334 330C333 336 329 338 324 338H188C183 338 179 336 178 330Z" fill="#032A20" />
+<path d="M208 40H304C346 40 368 62 371 100L382 262C384 296 368 312 336 312H176C144 312 128 296 130 262L141 100C144 62 166 40 208 40Z" fill="#FFFFFF" />
+<path d="M204 88H308C332 88 345 98 347 120L352 188C353 206 344 214 328 214H184C168 214 159 206 160 188L165 120C167 98 180 88 204 88Z" fill="#032A20" />
+<rect x="223" y="88" width="10" height="224" fill="#FFFFFF" />
+<rect x="279" y="88" width="10" height="224" fill="#FFFFFF" />
+<rect x="225" y="214" width="6" height="98" fill="#D5EBE1" />
+<rect x="281" y="214" width="6" height="98" fill="#D5EBE1" />
+<rect x="222" y="58" width="68" height="16" rx="8" fill="#032A20" />
+<rect x="228" y="62" width="56" height="8" rx="4" fill="#F2FF80" />
+<circle cx="180" cy="262" r="31" fill="#032A20" />
+<circle cx="332" cy="262" r="31" fill="#032A20" />
+<circle cx="180" cy="262" r="22" fill="#F2FF80" />
+<circle cx="332" cy="262" r="22" fill="#F2FF80" />
+<circle cx="180" cy="262" r="12" fill="#FFFFFF" />
+<circle cx="332" cy="262" r="12" fill="#FFFFFF" />
+</g>
+</g>
 </svg>
